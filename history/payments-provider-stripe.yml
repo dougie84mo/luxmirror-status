@@ -1,7 +1,7 @@
 url: https://api.stripe.com/healthcheck
 status: up
 code: 200
-responseTime: 115
-lastUpdated: 2026-12-03T21:59:49.989Z
+responseTime: 45
+lastUpdated: 2026-12-04T11:27:26.956Z
 startTime: 2026-11-03T01:00:29.425Z
 generator: Upptime <https://github.com/upptime/upptime>
