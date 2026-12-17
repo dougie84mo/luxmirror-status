@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/theluxmirror.com.ico",
     "slug": "theluxmirror-com",
     "status": "down",
-    "uptime": "99.27%",
-    "uptimeDay": "74.45%",
-    "uptimeWeek": "95.96%",
-    "uptimeMonth": "98.94%",
-    "uptimeYear": "99.27%",
+    "uptime": "99.24%",
+    "uptimeDay": "73.03%",
+    "uptimeWeek": "95.76%",
+    "uptimeMonth": "98.89%",
+    "uptimeYear": "99.24%",
     "time": 563,
     "timeDay": 1086,
     "timeWeek": 809,
@@ -18,7 +18,7 @@
     "dailyMinutesDown": {
       "2026-12-06": 57,
       "2026-12-15": 39,
-      "2026-12-17": 30,
+      "2026-12-17": 50,
       "2026-12-16": 338
     }
   },
@@ -28,11 +28,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/support.theluxmirror.com.ico",
     "slug": "help-center",
     "status": "down",
-    "uptime": "99.30%",
-    "uptimeDay": "75.12%",
-    "uptimeWeek": "96.11%",
-    "uptimeMonth": "98.98%",
-    "uptimeYear": "99.30%",
+    "uptime": "99.27%",
+    "uptimeDay": "73.70%",
+    "uptimeWeek": "95.90%",
+    "uptimeMonth": "98.94%",
+    "uptimeYear": "99.27%",
     "time": 637,
     "timeDay": 1160,
     "timeWeek": 1047,
@@ -41,7 +41,7 @@
     "dailyMinutesDown": {
       "2026-12-06": 52,
       "2026-12-15": 34,
-      "2026-12-17": 25,
+      "2026-12-17": 45,
       "2026-12-16": 333
     }
   },
@@ -51,11 +51,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/admin.theluxmirror.com.ico",
     "slug": "staff-console",
     "status": "down",
-    "uptime": "99.33%",
-    "uptimeDay": "75.79%",
-    "uptimeWeek": "96.25%",
-    "uptimeMonth": "99.03%",
-    "uptimeYear": "99.33%",
+    "uptime": "99.30%",
+    "uptimeDay": "74.38%",
+    "uptimeWeek": "96.05%",
+    "uptimeMonth": "98.98%",
+    "uptimeYear": "99.30%",
     "time": 193,
     "timeDay": 153,
     "timeWeek": 199,
@@ -64,7 +64,7 @@
     "dailyMinutesDown": {
       "2026-12-06": 48,
       "2026-12-15": 29,
-      "2026-12-17": 20,
+      "2026-12-17": 41,
       "2026-12-16": 328
     }
   },
