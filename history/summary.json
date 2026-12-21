@@ -5,13 +5,13 @@
     "icon": "https://icons.duckduckgo.com/ip3/theluxmirror.com.ico",
     "slug": "theluxmirror-com",
     "status": "down",
-    "uptime": "97.23%",
-    "uptimeDay": "74.62%",
-    "uptimeWeek": "81.53%",
-    "uptimeMonth": "95.62%",
-    "uptimeYear": "97.23%",
+    "uptime": "97.17%",
+    "uptimeDay": "71.68%",
+    "uptimeWeek": "81.11%",
+    "uptimeMonth": "95.52%",
+    "uptimeYear": "97.17%",
     "time": 631,
-    "timeDay": 994,
+    "timeDay": 1121,
     "timeWeek": 970,
     "timeMonth": 779,
     "timeYear": 631,
@@ -23,7 +23,7 @@
       "2026-12-18": 396,
       "2026-12-19": 268,
       "2026-12-20": 375,
-      "2026-12-21": 10
+      "2026-12-21": 52
     }
   },
   {
@@ -32,13 +32,13 @@
     "icon": "https://icons.duckduckgo.com/ip3/support.theluxmirror.com.ico",
     "slug": "help-center",
     "status": "down",
-    "uptime": "97.32%",
-    "uptimeDay": "75.30%",
-    "uptimeWeek": "82.10%",
-    "uptimeMonth": "95.76%",
-    "uptimeYear": "97.32%",
+    "uptime": "97.26%",
+    "uptimeDay": "72.36%",
+    "uptimeWeek": "81.68%",
+    "uptimeMonth": "95.67%",
+    "uptimeYear": "97.26%",
     "time": 703,
-    "timeDay": 1070,
+    "timeDay": 1101,
     "timeWeek": 1020,
     "timeMonth": 894,
     "timeYear": 703,
@@ -50,7 +50,7 @@
       "2026-12-18": 391,
       "2026-12-19": 263,
       "2026-12-20": 351,
-      "2026-12-21": 5
+      "2026-12-21": 47
     }
   },
   {
@@ -59,13 +59,13 @@
     "icon": "https://icons.duckduckgo.com/ip3/admin.theluxmirror.com.ico",
     "slug": "staff-console",
     "status": "down",
-    "uptime": "97.38%",
-    "uptimeDay": "75.98%",
-    "uptimeWeek": "82.49%",
-    "uptimeMonth": "95.86%",
-    "uptimeYear": "97.38%",
+    "uptime": "97.32%",
+    "uptimeDay": "73.03%",
+    "uptimeWeek": "82.07%",
+    "uptimeMonth": "95.76%",
+    "uptimeYear": "97.32%",
     "time": 190,
-    "timeDay": 152,
+    "timeDay": 226,
     "timeWeek": 168,
     "timeMonth": 179,
     "timeYear": 190,
@@ -76,7 +76,8 @@
       "2026-12-16": 328,
       "2026-12-18": 386,
       "2026-12-19": 259,
-      "2026-12-20": 346
+      "2026-12-20": 346,
+      "2026-12-21": 42
     }
   },
   {
