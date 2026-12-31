@@ -1,7 +1,7 @@
 url: https://status.supabase.com/api/v2/status.json
-status: up
+status: down
 code: 200
-responseTime: 285
-lastUpdated: 2026-12-31T03:28:06.764Z
+responseTime: 194
+lastUpdated: 2026-12-31T16:44:46.875Z
 startTime: 2026-11-03T01:00:44.132Z
 generator: Upptime <https://github.com/upptime/upptime>
